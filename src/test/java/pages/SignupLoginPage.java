@@ -10,15 +10,14 @@ public class SignupLoginPage extends BasePage {
     private By signupName = By.name("name");
     private By signupEmail = By.xpath("//input[@data-qa='signup-email']");
     private By signupButton = By.xpath("//button[@data-qa='signup-button']");
-
     private By loginEmail = By.xpath("//input[@data-qa='login-email']");
     private By loginPassword = By.xpath("//input[@data-qa='login-password']");
     private By loginButton = By.xpath("//button[@data-qa='login-button']");
-
     private By newUserSignupText = By.xpath("//h2[contains(text(),'New User Signup!')]");
     private By loginToAccountText = By.xpath("//h2[contains(text(),'Login to your account')]");
     private By loginError = By.xpath("//p[contains(text(),'Your email or password is incorrect!')]");
     private By emailAlreadyExistsError = By.xpath("//p[contains(text(),'Email Address already exist!')]");
+
 
     public SignupLoginPage(WebDriver driver, WebDriverWait wait) {
         super(driver, wait);

@@ -7,12 +7,12 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 
 public class ProductDetailPage extends BasePage {
 
-    private By productName = By.xpath("//div[@class='product-information']/h2");
-    private By productCategory = By.xpath("//div[@class='product-information']/p[contains(text(),'Category')]");
-    private By productPrice = By.xpath("//div[@class='product-information']/span/span");
-    private By productAvailability = By.xpath("//div[@class='product-information']/p[contains(text(),'Availability')]");
-    private By productCondition = By.xpath("//div[@class='product-information']/p[contains(text(),'Condition')]");
-    private By productBrand = By.xpath("//div[@class='product-information']/p[contains(text(),'Brand')]");
+    private By productName = By.xpath("//div[contains(@class,'product-information')]/h2");
+    private By productCategory = By.xpath("//div[contains(@class,'product-information')]//p[contains(.,'Category')]");
+    private By productPrice = By.xpath("//div[contains(@class,'product-information')]//span/span");
+    private By productAvailability = By.xpath("//div[contains(@class,'product-information')]//p[contains(.,'Availability')]");
+    private By productCondition = By.xpath("//div[contains(@class,'product-information')]//p[contains(.,'Condition')]");
+    private By productBrand = By.xpath("//div[contains(@class,'product-information')]//p[contains(.,'Brand')]");
     private By quantityInput = By.id("quantity");
     private By addToCartButton = By.xpath("//button[contains(@class,'cart')]");
     private By viewCartLink = By.xpath("//u[contains(text(),'View Cart')]");

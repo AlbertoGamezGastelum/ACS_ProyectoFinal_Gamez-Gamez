@@ -8,17 +8,13 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 public class AccountInformationPage extends BasePage {
 
     private By enterAccountInfoText = By.xpath("//b[contains(text(),'Enter Account Information')]");
-
     private By titleMr = By.id("id_gender1");
     private By password = By.id("password");
-
     private By days = By.id("days");
     private By months = By.id("months");
     private By years = By.id("years");
-
     private By newsletterCheckbox = By.id("newsletter");
     private By offersCheckbox = By.id("optin");
-
     private By firstName = By.id("first_name");
     private By lastName = By.id("last_name");
     private By company = By.id("company");
@@ -29,7 +25,6 @@ public class AccountInformationPage extends BasePage {
     private By city = By.id("city");
     private By zipcode = By.id("zipcode");
     private By mobileNumber = By.id("mobile_number");
-
     private By createAccountButton = By.xpath("//button[@data-qa='create-account']");
 
     public AccountInformationPage(WebDriver driver, WebDriverWait wait) {

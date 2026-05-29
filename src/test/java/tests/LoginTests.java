@@ -75,4 +75,43 @@ public class LoginTests extends Base {
 
         Assert.assertTrue(result);
     }
+
+    @Test
+    public void TC004_logoutUser() {
+
+        System.out.println("Iniciando TC004 Logout User");
+
+        HomePage homePage = new HomePage(driver, wait);
+        SignupLoginPage signupLoginPage = new SignupLoginPage(driver, wait);
+
+        String email = "gamez@test.com";
+        String password = "12345";
+
+        boolean homeVisible = homePage.isHomePageVisible();
+        Assert.assertTrue(homeVisible);
+
+        homePage.clickSignupLogin();
+
+        boolean loginVisible = signupLoginPage.isLoginToAccountVisible();
+        Assert.assertTrue(loginVisible);
+
+        signupLoginPage.enterLoginEmail(email);
+        signupLoginPage.enterLoginPassword(password);
+        signupLoginPage.clickLoginButton();
+
+        boolean loggedIn = homePage.isLoggedInVisible();
+        Assert.assertTrue(loggedIn);
+
+        homePage.clickLogout();
+
+        boolean result = signupLoginPage.isLoginToAccountVisible();
+
+        if (result) {
+            System.out.println("TC004 PASS");
+        } else {
+            System.out.println("TC004 FAIL");
+        }
+
+        Assert.assertTrue(result);
+    }
 }

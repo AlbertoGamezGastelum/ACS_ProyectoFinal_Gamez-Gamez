@@ -32,7 +32,7 @@ public class RegisterTests extends Base {
         boolean signupVisible = signupLoginPage.isNewUserSignupVisible();
         Assert.assertTrue(signupVisible);
 
-        signupLoginPage.enterSignupName("Alberto");
+        signupLoginPage.enterSignupName("Carlos");
         signupLoginPage.enterSignupEmail(email);
         signupLoginPage.clickSignupButton();
 
@@ -45,11 +45,11 @@ public class RegisterTests extends Base {
         accountInfo.selectNewsletter();
         accountInfo.selectOffers();
 
-        accountInfo.enterFirstName("Alberto");
+        accountInfo.enterFirstName("Carlos");
         accountInfo.enterLastName("Gamez");
         accountInfo.enterCompany("UABC");
-        accountInfo.enterAddress1("Street 123");
-        accountInfo.enterAddress2("Apartment 1");
+        accountInfo.enterAddress1("Calle 123");
+        accountInfo.enterAddress2("Casa 1");
         accountInfo.selectCountry("United States");
         accountInfo.enterState("California");
         accountInfo.enterCity("Los Angeles");
@@ -89,7 +89,7 @@ public class RegisterTests extends Base {
         HomePage homePage = new HomePage(driver, wait);
         SignupLoginPage signupLoginPage = new SignupLoginPage(driver, wait);
 
-        String existingEmail = "test@test.com";
+        String existingEmail = "gamez@test.com";
 
         boolean homeVisible = homePage.isHomePageVisible();
         Assert.assertTrue(homeVisible);
